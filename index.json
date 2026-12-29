@@ -1,1 +1,24 @@
-[]
+[
+    {
+        "name": "Mangago",
+        "id": 482915037,
+        "baseUrl": "https://www.mangago.me",
+        "lang": "en",
+        "typeSource": "single",
+        "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=https://www.mangago.me",
+        "dateFormat": "",
+        "dateFormatLocale": "",
+        "isNsfw": false,
+        "hasCloudflare": false,
+        "sourceCodeUrl": "https://raw.githubusercontent.com/Deanna1moon/myy-mangayomi-repos/refs/heads/main/javascript/manga/src/en/mangago.js",
+        "apiUrl": "",
+        "version": "1.0.0",
+        "isManga": true,
+        "itemType": 0,
+        "isFullData": false,
+        "appMinVerReq": "0.5.0",
+        "additionalParams": "",
+        "sourceCodeLanguage": 1,
+        "notes": ""
+    }
+]
